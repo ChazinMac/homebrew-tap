@@ -1,6 +1,6 @@
 cask "tellie" do
-  version "1.7.6"
-  sha256 "b0986f06853bb3696c3c0baf0d887692662108af61b2aeb82a09bdf5e09a9775"
+  version "1.8"
+  sha256 "43e54d051778e4995081a5d9c4160dc70038280f82c049f867b147f13ab29885"
 
   url "https://tellieapp.com/Tellie-#{version}.dmg"
   name "Tellie"
